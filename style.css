@@ -1,0 +1,113 @@
+/* Global Styles */
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #f9f7f3;
+  margin: 0;
+  padding: 0;
+}
+
+/* Logo */
+.logo-img {
+  height: 50px;
+  width: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Navbar Dropdown */
+.dropdown-menu {
+  background-color: #fff8f0;
+  border: 1px solid #d4af37;
+}
+
+.dropdown-item {
+  color: #333;
+  font-family: 'Playfair Display', serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f3e3c3;
+  color: #bfa046;
+  font-weight: 500;
+}
+
+.dropdown-item i {
+  transition: color 0.3s ease;
+}
+
+.dropdown-item:hover i {
+  color: #9c7c26;
+}
+
+/* Navbar Links */
+.nav-link {
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d4af37;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url("./image/backimguse.jpeg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: overlay;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero div {
+  animation: fadeInUp 1.2s ease;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+
+.hero a.btn {
+  font-size: 1.2rem;
+  padding: 0.75rem 1.5rem;
+}
+
+/* Hero Text Animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Hero Text */
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+  .hero a.btn {
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+  }
+}

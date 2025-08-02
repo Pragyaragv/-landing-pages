@@ -1,0 +1,91 @@
+/* Body and Typography */
+body {
+  background-color: #0c0c0c;
+  font-family: 'Libre Baskerville', serif;
+  font-size: 16px;
+  color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+h2, .section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #e0c378;
+  margin-bottom: 2rem;
+}
+.brand-name {
+  color: #b52e54;
+  font-style: italic;
+}
+/* Lead Paragraph */
+.lead {
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+  color: #e0e0e0;
+}
+
+/* Section Background */
+.why-choose-us {
+  background-color: #0c0c0c;
+}
+
+/* Feature List */
+.feature-list {
+  list-style: none;
+  padding-left: 0;
+  color: #e0c378;
+}
+
+.feature-list li {
+  margin-bottom: 0.75rem;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: #d4af37;
+  border-radius: 50%;
+}
+/* Image Styling */
+img {
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  display: block;
+}
+/* Watermark Overlay */
+.watermark::after {
+  content: url('./image/logo.png'); /* Replace with your transparent logo path */
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  opacity: 0.2;
+  width: 80px;
+  height: auto;
+}
+/* Container Spacing */
+.container {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInMove 1s ease-out forwards;
+}
+
+@keyframes fadeInMove {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customize Your Dress</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./explore.css" />
+  
+  <!-- Fonts (optional for elegance) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Background and Form Container -->
+<section class="form-section d-flex align-items-center justify-content-center">
+  <div class="form-wrapper p-5 rounded shadow-lg bg-white bg-opacity-75">
+    <h2 class="mb-4 text-center title">Customize Your Dream Dress</h2>
+    
+    <form onsubmit="showPopup(); return false;">
+      <div class="row mb-3">
+        <div class="col-md-6">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" id="name" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+          <label for="age" class="form-label">Age</label>
+          <input type="number" id="age" class="form-control" required />
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6">
+          <label for="phone" class="form-label">Phone Number</label>
+          <input type="tel" id="phone" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" class="form-control" required />
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="gender" class="form-label">Gender</label>
+        <select id="gender" class="form-select" required>
+          <option value="">Select...</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Non-Binary</option>
+          <option>Prefer Not to Say</option>
+        </select>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col-md-6">
+          <label for="date" class="form-label">Appointment Date</label>
+          <input type="date" id="date" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+          <label for="mode" class="form-label">Mode</label>
+          <select id="mode" class="form-select" required>
+            <option value="">Select...</option>
+            <option>Online</option>
+            <option>Offline</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="event" class="form-label">Event</label>
+        <select id="event" class="form-select" required>
+          <option value="">Choose an event</option>
+          <option>Date Night</option>
+          <option>Office Meeting</option>
+          <option>Party</option>
+          <option>Anniversary</option>
+          <option>Birthday</option>
+          <option>Sweet 16</option>
+          <option>Prom Date</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="style" class="form-label">Preferred Style</label>
+        <select id="style" class="form-select" required>
+          <option value="">Choose a style</option>
+          <option>Indian</option>
+          <option>Indo-Western</option>
+          <option>Celebrity-Inspired</option>
+          <option>Korean</option>
+          <option>American</option>
+          <option>France-Inspired</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="vibe" class="form-label">Vibe</label>
+        <select id="vibe" class="form-select" required>
+          <option value="">Select a vibe</option>
+          <option>Cool</option>
+          <option>Cozy</option>
+          <option>Sexy</option>
+          <option>Elegant</option>
+          <option>Classy</option>
+          <option>Chic</option>
+          <option>Retro</option>
+          <option>Everyday Look</option>
+        </select>
+      </div>
+
+      <div class="text-center mt-4">
+        <button type="submit" class="btn btn-dark px-5">Submit</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Popup Alert -->
+<script>
+  function showPopup() {
+    alert("We will get in touch with you soon.");
+  }
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

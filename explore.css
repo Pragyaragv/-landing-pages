@@ -1,0 +1,39 @@
+/* Background section with image */
+.form-section {
+  min-height: 100vh;
+  background-image: url('./image/explore.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Form card */
+.form-wrapper {
+  max-width: 800px;
+  width: 100%;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Heading Style */
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #2c2c2c;
+}
+
+/* Optional: Fade-in animation */
+.form-wrapper {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
